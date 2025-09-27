@@ -8,7 +8,7 @@ import { nanoid } from 'nanoid'
 import moment from 'moment'
 const App = () => {
   const [open, setOpen] = useState(false);
-  const {books, setBook, statusUpdate, deleteBook} = useBook();
+  const {books, setBook, statusUpdate, deleteBook} : any = useBook();
   const [form] = Form.useForm();
   const createBook = (values: any) => {
     values.id = nanoid();
